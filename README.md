@@ -5,3 +5,7 @@
 Sage is a WordPress starter theme with a modern development workflow.
 
 Sage Repo: [https://github.com/roots/sage](https://github.com/roots/sage)
+
+## Upgrading
+
+From 9.1 (Laravel 8) to 9.2 (Laravel 12/13): see [UPGRADE.md](UPGRADE.md).
